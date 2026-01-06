@@ -1,7 +1,7 @@
 # easy-mern-with-mysql
 ## Description
 An easy example of MERN server with MySQL, Express, React, Node. 
-I Made it just for didactic goals but maybe you can use for start an app. Here i recorded the videotutorial: https://www.youtube.com/watch?v=c8hE83mueFo&t=1759s
+
 The use is very simple, there are two folders. 
 In the API folder you have all the node-express-mysql module in the file index.js.
 First i created a mysql connection, then started the express server and finally made 3 app.get() requests to CREATE, READ or DELETE values from the db.
@@ -37,9 +37,7 @@ The server is up and listening in port 4000. Now go to front:
 $ cd ../react-front/
 $ npm start
 ```
-Now the react server is up too. You can check if all work fine in `http://localhost:3000`. 
-Also you can add values sending GET values to the API `/add?param1=example&param2=example2`. For example: `http://localhost:4000/teams/add?name=Test&description=Another Test Team`
-Same for deleting if you pass the id of the team you want to delete: `http://localhost:4000/teams/delete?id=2`.
+
 
 ## Testing
 I just added an standard lint to the back. You can test each change on your code with:
@@ -50,9 +48,8 @@ and fix eslint suggests with
 ## Some tips if you want to dev this more and take serious
 You want to use this code to start a serious project? This is just the tip of the iceberg... 
 - Make your form to create, read, update or reload values (CRUD) in the React front. And use POST method instead of GET.  In express you would change all the app.get() to app.post(). Maybe you can keep just the read methods with GET and migrate the rest to POST.
-- Make a 404 file. Its very easy with express make an `res.status(404).render("404")`
+
 - Add some middlewares. There are some of Hapi framework that we can use, like Joi and Boom to handle errors.
 - Make it safety. I just added CORS to admit changes from the same URL... but it still very, very insecure. You can use Helmet and Passport middleware to handle headers and JWT authentication. Also you can automatize the bugs check with snyk.
 - Make your imagination fly. The world of node+express+react is huge. You can change mysql to mongoose, you can make a very big and fancy frontend with react, you can add redux to handle all the states in a store, you can add cache handle to make it faster, and of course finally go to production.
 
-As i said before. This is the tip of the iceberg, and i made as part of videotutorial. The interesting work starts here.
